@@ -1,6 +1,0 @@
-{
-  "enc_aes_key": "<clé AES chiffrée RSA, encodée Base64>",
-  "nonce": "<nonce AES-GCM 12 octets, encodé Base64>",
-  "ciphertext": "<message chiffré AES-GCM, encodé Base64>",
-  "signature": "<signature RSA-PSS, encodée Base64>"
-}
